@@ -1,0 +1,77 @@
+/* Full page background */
+.app-container {
+  background-color: #f4f4f4;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Center card */
+.card {
+  background-color: white;
+  padding: 30px;
+  border-radius: 12px;
+  width: 350px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Inputs */
+.input-box {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+/* Button */
+.predict-btn {
+  width: 100%;
+  background-color: #4a4aff;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+/* Fix: Custom File Upload Button */
+.file-upload-label {
+  display: inline-block;
+  padding: 10px 15px;
+  background-color: #4a4aff;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.file-upload-label:hover {
+  opacity: 0.9;
+}
+
+/* Hide original file input */
+.file-input {
+  display: none;
+}
+
+/* Result text */
+.result-text {
+  margin-top: 15px;
+  color: #00aa55;
+}
+
+/* Footer */
+.footer-text {
+  margin-top: 20px;
+  font-size: 12px;
+  opacity: 0.6;
+}
